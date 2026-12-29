@@ -1,0 +1,14 @@
+# Compiled verification binaries
+verify
+verification/verify
+*.o
+*.out
+*.exe
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS metadata
+.DS_Store

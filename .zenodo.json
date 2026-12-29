@@ -1,0 +1,19 @@
+{
+  "title": "Bipartite Degree-Diameter (Delta = 8, D = 5) Record Graph on 2,304 Vertices and Six Verified Arc-Transitive Coset Graphs",
+  "upload_type": "dataset",
+  "description": "Explicit 2,304-vertex 8-regular bipartite graph of diameter 5 (41.13% of the bipartite Moore bound, exceeding the 2*N(8,4)=2,200 double-cover ceiling by 104 vertices) constructed via a dependent-direction F_2^4 lift over F_3^2 rtimes Z/8, plus six verified arc-transitive coset graphs and an exhaustive C++20 verifier.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "degree-diameter problem",
+    "bipartite graphs",
+    "arc-transitive graphs",
+    "voltage graphs",
+    "extremal graph theory"
+  ]
+}
